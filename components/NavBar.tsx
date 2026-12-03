@@ -66,7 +66,7 @@ export default function NavBar() {
           {/* 로고 */}
           <Link href="/" className="flex items-center gap-1.5 select-none">
             <span className="font-mono text-base font-bold tracking-tight text-white">
-              HANi
+              BIO-IP
             </span>
             <span className="rounded-md bg-orange-600 px-1.5 py-0.5 text-[10px] font-semibold tracking-widest text-white">
               play
@@ -136,7 +136,7 @@ export default function NavBar() {
             className="flex items-center gap-1.5 select-none"
             onClick={() => setOpen(false)}
           >
-            <span className="font-mono text-sm font-bold text-white">HANi</span>
+            <span className="font-mono text-sm font-bold text-white">BIO-IP</span>
             <span className="rounded-md bg-orange-600 px-1.5 py-0.5 text-[10px] font-semibold tracking-widest text-white">
               play
             </span>
@@ -185,7 +185,7 @@ export default function NavBar() {
 
         {/* 드로어 하단 */}
         <div className="mt-auto border-t border-zinc-800 px-5 py-4">
-          <p className="text-[10px] text-zinc-600">© 2026 HANiplay</p>
+          <p className="text-[10px] text-zinc-600">© 2026 BIO-IP PLAY by HANiverse</p>
         </div>
       </div>
     </>

@@ -35,7 +35,7 @@ function Spinner({ className = "h-6 w-6" }: { className?: string }) {
 }
 
 // Brand mark burned into every newly recorded frame.
-const WATERMARK_LOGO = "HANiplay";
+const WATERMARK_LOGO = "BIO-IP PLAY";
 
 // ─── Metadata form constants ───────────────────────────────────────────────────
 
@@ -569,9 +569,9 @@ export default function ChallengePage() {
     const file = new File([blob], `bio-ip-challenge.${ext}`, { type: blob.type });
     try {
       if (navigator.canShare?.({ files: [file] })) {
-        await navigator.share({ files: [file], title: "HANiplay Challenge", text: "나의 Bio-IP 챌린지 🎬" });
+        await navigator.share({ files: [file], title: "BIO-IP PLAY Challenge", text: "나의 Bio-IP 챌린지 🎬" });
       } else if (navigator.share) {
-        await navigator.share({ title: "HANiplay Challenge", url: window.location.href });
+        await navigator.share({ title: "BIO-IP PLAY Challenge", url: window.location.href });
       }
     } catch { /* user cancelled */ }
   }, [watermarkResult]);

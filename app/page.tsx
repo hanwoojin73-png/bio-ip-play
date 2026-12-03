@@ -91,7 +91,7 @@ const FEATURES: Feature[] = [
     iconKey:     "watermark",
     title:       "워터마크 녹화",
     badge:       "Watermark ID",
-    description: "촬영하는 모든 프레임에 HANiplay 마크와 고유 워터마크 ID, 날짜를 합성합니다. 같은 ID가 보관함과 증명서에 기록됩니다.",
+    description: "촬영하는 모든 프레임에 BIO-IP PLAY 마크와 고유 워터마크 ID, 날짜를 합성합니다. 같은 ID가 보관함과 증명서에 기록됩니다.",
     accent:      "from-emerald-500 to-teal-600",
     badgeClass:  "bg-emerald-900/60 text-emerald-300",
     borderHover: "hover:border-emerald-700/60",
@@ -168,7 +168,7 @@ export default function LandingPage() {
           {/* Protocol badge */}
           <span className="inline-flex items-center gap-2 rounded-full border border-orange-700/50 bg-orange-950/60 px-4 py-1.5 text-xs font-semibold text-orange-300 backdrop-blur-sm">
             <span className="h-1.5 w-1.5 rounded-full bg-orange-400" />
-            HANiplay · Beta
+            BIO-IP PLAY · Beta
           </span>
 
           {/* Headline */}
@@ -209,7 +209,7 @@ export default function LandingPage() {
               Technology
             </p>
             <h2 className="text-2xl font-bold sm:text-3xl">
-              HANiplay만의 기술
+              BIO-IP PLAY만의 기술
             </h2>
           </div>
 
@@ -343,7 +343,7 @@ export default function LandingPage() {
 
       {/* ── Footer ── */}
       <footer className="border-t border-zinc-800 px-6 py-6 text-center text-xs text-zinc-600">
-        © 2026 HANiplay — PLAY your Bio-IP
+        © 2026 BIO-IP PLAY by HANiverse
       </footer>
     </div>
   );

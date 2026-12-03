@@ -122,7 +122,7 @@ function openLicenseCertificate(asset: BioIPAssetRecord) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HANiplay 라이선스 확인서</title>
+  <title>BIO-IP PLAY 라이선스 확인서</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -240,15 +240,15 @@ function openLicenseCertificate(asset: BioIPAssetRecord) {
 <body>
   <div class="cert">
     <div class="header">
-      <p class="platform">HANiplay</p>
+      <p class="platform">BIO-IP PLAY</p>
       <p class="title-ko">라이선스 확인서</p>
       <p class="title-en">Bio-IP License Registration</p>
-      <div class="seal">HANi<br/>play</div>
+      <div class="seal">BIO-IP<br/>PLAY</div>
     </div>
 
     <div class="body">
       <p class="intro">
-        본 확인서는 HANiplay 플랫폼에 등록된 Bio-IP 자산의<br/>
+        본 확인서는 BIO-IP PLAY 플랫폼에 등록된 Bio-IP 자산의<br/>
         등록 사실을 증명합니다.
       </p>
 
@@ -278,7 +278,7 @@ function openLicenseCertificate(asset: BioIPAssetRecord) {
         </tr>
         <tr>
           <td class="label">발급 플랫폼</td>
-          <td class="value">HANiplay (bio-ip-play.vercel.app)</td>
+          <td class="value">BIO-IP PLAY (bio-ip-play.vercel.app)</td>
         </tr>
       </table>
     </div>
@@ -286,7 +286,7 @@ function openLicenseCertificate(asset: BioIPAssetRecord) {
     <div class="footer">
       <div class="footer-left">
         bio-ip-play.vercel.app<br/>
-        © HANiplay. All rights reserved.
+        © HANiverse. All rights reserved.
       </div>
       <div class="footer-right">
         <p class="issued-label">발급일</p>
@@ -505,7 +505,7 @@ function AssetCard({ asset, onDelete, onUpdate }: AssetCardProps) {
       {/* Share */}
       <div className="border-t border-zinc-800 pt-3">
         <ShareButton
-          text={`내 Bio-IP "${asset.owner_name ?? asset.title}"를 등록했어요! #BioIP #HANiplay`}
+          text={`내 Bio-IP "${asset.owner_name ?? asset.title}"를 등록했어요! #BioIP #BIOIPPLAY`}
         />
       </div>
     </article>
